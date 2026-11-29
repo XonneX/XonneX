@@ -3,6 +3,7 @@
     "extends": [
         "config:recommended"
     ],
+    "assignees": ["XonneX"],
     "nix": {
         "enabled": true
     }
